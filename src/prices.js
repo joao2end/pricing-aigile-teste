@@ -9,3 +9,6 @@ export const products = [
 export const reais = (cents) => (cents / 100).toFixed(2).replace('.', ',');
 
 export const activeProducts = (list = products) => list.filter((p) => p.active);
+
+/** Total of a list of products, in cents. */
+export const total = (list) => list.reduce((sum, p) => sum + p.cents, 0);
