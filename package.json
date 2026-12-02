@@ -1,0 +1,6 @@
+{
+  "name": "pricing-teste",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
