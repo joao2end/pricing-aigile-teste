@@ -9,3 +9,5 @@ Rodar os testes:
 ```
 node --test
 ```
+
+Preços em centavos; a tela mostra em reais.
